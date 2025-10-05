@@ -1,6 +1,10 @@
 # DhakaFlix Stremio Addon
 
+> **Note:** This addon only works with ISPs that provide **DhakaFlix FTP access (BDIX)** in Bangladesh.
+
 A Stremio addon that provides access to DhakaFlix (BDIX) content including series, anime, and movies.
+
+---
 
 ## Prerequisites
 
@@ -11,7 +15,9 @@ Before you begin, ensure you have the following installed on your system:
 - **Git** - [Download here](https://git-scm.com/)
 - *(Optional)* **Docker** - [Get Docker](https://docs.docker.com/get-docker/) (for containerized setup)
 
-## Installation & Setup
+---
+
+## Installation Setup (Manual)
 
 ### 1. Clone the Repository
 
@@ -32,7 +38,8 @@ npm install
 node index.js
 ```
 
-The addon will start on port 7001 by default. You'll see output similar to:
+The addon will start on port **7001** by default. You’ll see output similar to:
+
 ```
 ===================================================
 - Install URL in Stremio: http://localhost:7001/manifest.json
@@ -42,9 +49,10 @@ The addon will start on port 7001 by default. You'll see output similar to:
 ### 4. Install in Stremio
 
 1. Copy the install URL from the terminal output
-2. Open Stremio
-3. Go to **Settings** → **Addons**
-4. Click **Add Addon** and paste the URL: `http://localhost:7001/manifest.json`
+2. Open **Stremio**
+3. Go to **Settings → Addons**
+4. Click **Add Addon** and paste the URL:
+   `http://localhost:7001/manifest.json`
 5. Click **Install**
 
 ---
